@@ -1,5 +1,20 @@
 # zcan_usb — Linux SocketCAN Driver for NXP USB CANFD DEBUG
 
+> ## ⚠️ Archived — superseded by open firmware
+>
+> This project is **no longer maintained**. There is now an **open-source
+> firmware** for this adapter that makes it speak the mainline Linux
+> [`gs_usb`](https://www.kernel.org/doc/html/latest/networking/device_drivers/can/gs_usb.html)
+> protocol (USB ID `1d50:606f`). Once flashed, the adapter works out of the box
+> with the in-tree `gs_usb` kernel driver — **no out-of-tree module, no DKMS,
+> no reverse-engineered protocol required.**
+>
+> **→ [BogdanOlar/usb-can-fd-rs](https://github.com/BogdanOlar/usb-can-fd-rs)**
+>
+> With the open firmware flashed, this driver is obsolete. The repository is
+> kept read-only as a reference for the reverse-engineered stock protocol
+> (see [PROTOCOL.md](PROTOCOL.md)).
+
 A fully reverse-engineered Linux kernel driver for the **NXP USB CANFD DEBUG**
 adapter (USB ID `04d8:0053`), also sold as:
 - Zhiyuan Electronics USBCANFD-200U
